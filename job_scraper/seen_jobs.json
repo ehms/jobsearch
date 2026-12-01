@@ -10281,5 +10281,55 @@
     ],
     "skip_reason": "remotegamejobs.com is blocked in this cloud session \u2014 could not verify posting date, role details, Ireland/EU eligibility, or current status.",
     "notes": "Appeared in environment artist search. Described as permanent and fully remote with benefits. Unable to verify EU/Ireland eligibility. Check remotegamejobs.com or Terrible Posture's own careers page directly."
+  },
+  {
+    "title": "Unreal Engine Technical Artist / Scene Designer",
+    "company": "IxDF (Interaction Design Foundation)",
+    "location": "Remote (Worldwide)",
+    "url": "https://ixdf.org/jobs/unreal-engine-technical-artist-scene-designer-remote",
+    "first_seen": "2026-12-01",
+    "fit": "high",
+    "status": "new",
+    "posting_date": "2026-11-24",
+    "requirements": [
+      "Hands-on Unreal Engine experience required",
+      "Portfolio of finished Unreal Engine environments",
+      "Ability to rebuild Unity scenes in Unreal Engine",
+      "Import FBX models, set up materials/textures",
+      "Match composition, lighting, atmosphere from reference"
+    ],
+    "notes": "Freelance contract, flexible hours, applicant states own rate. 3D assets for game developers in Low Poly and Stylized styles. Small test task may be required."
+  },
+  {
+    "title": "Creative Interaction Designer",
+    "company": "CPL (client undisclosed)",
+    "location": "Dublin City, Ireland (Hybrid 2-3 days on-site)",
+    "url": "https://www.cpl.com/job/creative-interaction-designer",
+    "first_seen": "2026-12-01",
+    "fit": "medium",
+    "status": "new",
+    "posting_date": "unknown",
+    "requirements": [
+      "Motion and interaction design experience",
+      "Translate complex business concepts into design experiences",
+      "Visual storytelling capability"
+    ],
+    "notes": "6-month maternity/paternity cover contract. Salary: \u20ac65,000. Hybrid 2-3 days on-site Dublin City."
+  },
+  {
+    "title": "Integrated Digital Designer",
+    "company": "OLIVER Agency",
+    "location": "Dublin, Ireland",
+    "url": "https://job-boards.greenhouse.io/oliver/jobs/7262294",
+    "first_seen": "2026-12-01",
+    "fit": "low-medium",
+    "status": "new",
+    "posting_date": "2026-11-20",
+    "requirements": [
+      "Strong animation background",
+      "Motion graphics capability",
+      "Digital design for brand/agency work"
+    ],
+    "notes": "Reposted ~Nov 20 2026. Brand agency (FMCG client). Not core technical art role but has animation/motion element."
   }
 ]
