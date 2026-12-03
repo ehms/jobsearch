@@ -10331,5 +10331,19 @@
       "Digital design for brand/agency work"
     ],
     "notes": "Reposted ~Nov 20 2026. Brand agency (FMCG client). Not core technical art role but has animation/motion element."
+  },
+  {
+    "id": "giant-animation-mid-3d-animator-2026",
+    "title": "Mid 3D Animator",
+    "company": "Giant Animation",
+    "location": "Dublin, Ireland (studio + flexible remote)",
+    "url": "https://ie.indeed.com/cmp/Giant-Animation/jobs",
+    "first_seen": "2026-12-03",
+    "fit": "low",
+    "status": "skipped",
+    "posting_date": "circa 2026-11-03 (~30 days ago from Dec 3)",
+    "requirements": "Production animation experience in 3D/CG series or features, strong Maya skills, Shotgrid a plus. Dublin studio with remote flexibility (Irish TZ).",
+    "notes": "Animation-first role (Maya-based). Outside 14-day window. Shem is tech artist/3D generalist, not production animator. Blender not mentioned. Low fit.",
+    "skip_reason": "Animation specialist role requiring Maya production experience; outside 14-day search window; low fit for tech artist/3D generalist profile"
   }
 ]
