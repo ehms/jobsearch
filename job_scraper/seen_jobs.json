@@ -10382,5 +10382,25 @@
     ],
     "notes": "Strong Blender skills requirement matches Shem well. Would be medium-high fit if not for Senior title. Worth monitoring for a mid-level equivalent.",
     "skip_reason": "Senior title violates seniority filter (mid-level only). Would otherwise be medium-high fit."
+  },
+  {
+    "id": "wolcen-studio-environment-artist-remote-eu-2026-12-08",
+    "title": "Mid-level Environment Artist",
+    "company": "Wolcen Studio",
+    "location": "Remote (Europe)",
+    "url": "https://wolcenstudio.bamboohr.com/careers/73",
+    "first_seen": "2026-12-08",
+    "fit": "high",
+    "status": "needs_verification",
+    "posting_date": "2026-12-07",
+    "requirements": [
+      "Unreal Engine 5",
+      "Blender / Maya / Houdini (3D modeling & scene building)",
+      "Environment art and world building",
+      "Mid-level (3+ years experience)",
+      "Must be based in Europe (remote)"
+    ],
+    "notes": "Found via Animation/VFX/Game Industry Google Sheets job tracker (Dec 7 date). Wolcen Studio is based in Nice, France; fully remote for EU candidates. Source site (bamboohr) was blocked in this session \u2014 needs manual verification. Posting is for unannounced game project 'Project Pantheon'.",
+    "skip_reason": null
   }
 ]
