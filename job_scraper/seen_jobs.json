@@ -10558,5 +10558,133 @@
     "posting_date": "unknown",
     "requirements": "Unknown",
     "skip_reason": "Could not verify as Dublin role - only India-based Advarra 2D Artist listings found in search results"
+  },
+  {
+    "title": "FX TD",
+    "company": "Windmill Lane Pictures",
+    "location": "Dublin, Ireland",
+    "url": "https://www.entertainmentcareers.net/windmill-lane-pictures/fx-td/job/298761/",
+    "first_seen": "2026-12-10",
+    "fit": "high",
+    "status": "new",
+    "posting_date": "date unknown - site blocked, verify directly",
+    "requirements": [
+      "FX TD for film/TV",
+      "Likely: Houdini, Maya, procedural FX",
+      "Windmill Lane Pictures (Disney+/HBO/Netflix credits)"
+    ],
+    "notes": "Windmill Lane is a priority cold-call target. Job ID 298761 is higher than 3D Generalist (295245) seen 2026-11-12, suggesting recent post. Verify at entertainmentcareers.net."
+  },
+  {
+    "title": "VFX Pipeline TD",
+    "company": "Windmill Lane Pictures",
+    "location": "Dublin, Ireland",
+    "url": "https://www.entertainmentcareers.net/windmill-lane-pictures/vfx-pipeline-td/job/298760/",
+    "first_seen": "2026-12-10",
+    "fit": "high",
+    "status": "new",
+    "posting_date": "date unknown - site blocked, verify directly",
+    "requirements": [
+      "VFX Pipeline TD for film/TV",
+      "Likely: Python, Nuke, pipeline development",
+      "Windmill Lane Pictures"
+    ],
+    "notes": "Pipeline/tools role - strong fit for Shem's Python + procedural workflow skills. Verify at entertainmentcareers.net."
+  },
+  {
+    "title": "Lighting TD",
+    "company": "Windmill Lane Pictures",
+    "location": "Dublin, Ireland",
+    "url": "https://www.entertainmentcareers.net/windmill-lane-pictures/lighting-td/job/298759/",
+    "first_seen": "2026-12-10",
+    "fit": "medium",
+    "status": "new",
+    "posting_date": "date unknown - site blocked, verify directly",
+    "requirements": [
+      "Lighting TD for film/TV",
+      "Likely: Katana, Nuke, Houdini",
+      "Windmill Lane Pictures"
+    ],
+    "notes": "Lighting not Shem's core skill but Windmill Lane is a cold-call target. Verify posting status."
+  },
+  {
+    "title": "VFX Artist",
+    "company": "Black Shamrock (a Virtuos Studio)",
+    "location": "Dublin, Ireland (on-site)",
+    "url": "https://outscal.com/job/vfx-artist-at-virtuos-in-dublin-county-dublin-ireland-2",
+    "first_seen": "2026-12-10",
+    "fit": "high",
+    "status": "new",
+    "posting_date": "possibly December 2026 (search results show very recent post)",
+    "requirements": [
+      "3+ years experience in gaming industry as VFX Artist on AAA project",
+      "Advanced knowledge of DCC (Maya, Blender, Houdini)",
+      "Unreal Engine experience",
+      "On-site Dublin required"
+    ],
+    "salary": "\u20ac60,000 - \u20ac80,000 (from aggregators, unconfirmed)",
+    "notes": "Role has been active on/off since July 2026. This is a new aggregator URL with a potentially fresh posting date. Blender listed as valid DCC. Strong fit for Shem's Unreal + 3D skills."
+  },
+  {
+    "title": "Technical Artist (Unreal)",
+    "company": "Magic Media",
+    "location": "Remote (worldwide)",
+    "url": "https://builtin.com/job/technical-artist-unreal/8851233",
+    "first_seen": "2026-12-10",
+    "fit": "high",
+    "status": "new",
+    "posting_date": "date unknown",
+    "requirements": [
+      "Unreal Engine technical art",
+      "Likely: shaders, materials, pipeline tools",
+      "Remote/worldwide - EU eligible unclear"
+    ],
+    "notes": "Magic Media had a Technical Artist (Unreal) on 2026-07-19 (skipped - reason unknown). This new builtin.com URL may be a fresh re-post. Verify EU eligibility and seniority level."
+  },
+  {
+    "title": "Senior 3D Generalist Artist",
+    "company": "Magic Media",
+    "location": "Remote",
+    "url": "https://jobs.workable.com/jobs/813f098f-f656-4540-bc8a-b10950deb7a9.md",
+    "first_seen": "2026-12-10",
+    "fit": "low",
+    "status": "skipped",
+    "posting_date": "date unknown",
+    "requirements": [
+      "Senior 3D generalist",
+      "Remote/worldwide"
+    ],
+    "skip_reason": "Senior level - above Shem's mid-level target"
+  },
+  {
+    "title": "Junior Technical Artist",
+    "company": "Black Shamrock (a Virtuos Studio)",
+    "location": "Dublin, Hybrid",
+    "url": "https://outscal.com/job/junior-technical-artist-at-virtuos-in-ireland-1",
+    "first_seen": "2026-12-10",
+    "fit": "low",
+    "status": "skipped",
+    "posting_date": "date unknown",
+    "requirements": [
+      "Junior technical artist",
+      "Dublin Hybrid",
+      "Blender/DCC"
+    ],
+    "skip_reason": "Junior level - below Shem's mid-level target seniority"
+  },
+  {
+    "title": "Motion Graphics Editor",
+    "company": "TeamPeople",
+    "location": "Dublin, Ireland",
+    "url": "https://www.ziprecruiter.ie/jobs/581527735-motion-graphics-editor-at-teampeople",
+    "first_seen": "2026-12-10",
+    "fit": "medium",
+    "status": "skipped",
+    "posting_date": "2026-08-21",
+    "requirements": [
+      "5+ years motion/animation",
+      "After Effects, Cinema 4D, Premiere Pro"
+    ],
+    "skip_reason": "Posted August 21, 2026 - likely expired (3.5 months old)"
   }
 ]
