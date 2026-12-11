@@ -10686,5 +10686,121 @@
       "After Effects, Cinema 4D, Premiere Pro"
     ],
     "skip_reason": "Posted August 21, 2026 - likely expired (3.5 months old)"
+  },
+  {
+    "title": "Mid-Level 3D Artist",
+    "company": "StoryToys",
+    "location": "Dublin, Ireland (hybrid)",
+    "url": "https://apply.workable.com/storytoys/jobs/view/44387279C1.md",
+    "first_seen": "2026-12-11",
+    "fit": "medium",
+    "status": "new",
+    "posting_date": "unknown (Nov 2026 ref)",
+    "requirements": [
+      "Maya",
+      "Unity",
+      "3D modeling",
+      "texturing",
+      "animation",
+      "12-month FTC"
+    ],
+    "notes": "Maya-based not Blender, but adjacent DCC. Dublin-based StoryToys (Team17 subsidiary). Mid-level seniority confirmed."
+  },
+  {
+    "title": "3D Environment Artist",
+    "company": "Keywords Studios",
+    "location": "Unknown (HQ Dublin, role location unverified)",
+    "url": "https://freehire.me/jobs/3d-environment-artist-keywords-studios-z4zoentq",
+    "first_seen": "2026-12-11",
+    "fit": "high",
+    "status": "new",
+    "posting_date": "unknown",
+    "requirements": [
+      "Blender",
+      "Unreal Engine",
+      "Unity",
+      "Substance Painter",
+      "Substance Designer",
+      "2+ years AAA games",
+      "environment art"
+    ],
+    "notes": "Blender + Unreal match Shem exactly. Keywords HQ is Dublin but specific role location unclear \u2014 verify before applying."
+  },
+  {
+    "title": "3D Art Lead",
+    "company": "StoryToys",
+    "location": "Dublin, Ireland",
+    "url": "https://apply.workable.com/storytoys/jobs/view/9EB4FA9382.md",
+    "first_seen": "2026-12-11",
+    "fit": "high",
+    "status": "skipped",
+    "posting_date": "~2026-09-21",
+    "requirements": [
+      "Maya",
+      "Unity",
+      "Python",
+      "C#",
+      "pipeline",
+      "team lead"
+    ],
+    "skip_reason": "Lead-level role \u2014 above mid-level target",
+    "notes": "Would be excellent fit if seeking Lead. Python/C# pipeline work very relevant."
+  },
+  {
+    "title": "Senior FX Artist (Unreal Engine)",
+    "company": "Brown Bag Films",
+    "location": "Dublin, Ireland (hybrid)",
+    "url": "https://www.ziprecruiter.ie/jobs/580107034-senior-fx-artist-unreal-engine-at-milo-hr",
+    "first_seen": "2026-12-11",
+    "fit": "high",
+    "status": "skipped",
+    "posting_date": "2026-08-12",
+    "requirements": [
+      "Unreal Engine",
+      "FX",
+      "VFX",
+      "senior level",
+      "EU candidates only"
+    ],
+    "skip_reason": "Senior level \u2014 above mid-level target",
+    "notes": "Posted Aug 12 2026 \u2014 also likely expired (120+ days old)"
+  },
+  {
+    "title": "Real Time Game VFX Artist",
+    "company": "Magic Media",
+    "location": "Remote (worldwide)",
+    "url": "https://apply.workable.com/magic-media/jobs/view/8E0320050A.md",
+    "first_seen": "2026-12-11",
+    "fit": "high",
+    "status": "skipped",
+    "posting_date": "unknown (~Jul 2026)",
+    "requirements": [
+      "Unreal Engine",
+      "VFX",
+      "real-time particles",
+      "shaders",
+      "games"
+    ],
+    "skip_reason": "Likely expired \u2014 Jul 2026 posting date, 5+ months old",
+    "notes": "High fit on skills. Remote. If still active would be a strong candidate."
+  },
+  {
+    "title": "Senior Real-Time VFX Artist",
+    "company": "Magic Media",
+    "location": "Remote (worldwide)",
+    "url": "https://jobs.workable.com/jobs/f7249a1e-0f73-4ce3-8e9d-38f24bd06874.md",
+    "first_seen": "2026-12-11",
+    "fit": "high",
+    "status": "skipped",
+    "posting_date": "~2026-04 (Apr 2026)",
+    "requirements": [
+      "Unreal Engine",
+      "VFX",
+      "senior",
+      "texture authoring",
+      "HLSL/GLSL shaders"
+    ],
+    "skip_reason": "Senior level \u2014 above mid-level target; also expired (8+ months old)",
+    "notes": "Double skip: seniority + age."
   }
 ]
