@@ -10802,5 +10802,81 @@
     ],
     "skip_reason": "Senior level \u2014 above mid-level target; also expired (8+ months old)",
     "notes": "Double skip: seniority + age."
+  },
+  {
+    "id": "cosociety-junior-mid-technical-artist-ue5-gaussian-2026",
+    "title": "Junior/Mid Technical Artist \u2013 Unreal Engine / Gaussian Splatting",
+    "company": "Co.Society",
+    "location": "Remote (Europe)",
+    "url": "https://forums.unrealengine.com/t/hiring-junior-mid-technical-artist-unreal-engine-gaussian-splatting/2729892",
+    "first_seen": "2026-12-15",
+    "fit": "high",
+    "status": "new",
+    "posting_date": "unknown",
+    "requirements": [
+      "1\u20133 years environment or technical art experience",
+      "Hands-on Unreal Engine 5 (scene setup, lighting, materials, cameras)",
+      "Building Gaussian Splatting (3DGS) scenes from conventional 3D assets",
+      "Tuning environments for smooth web performance (WebGPU platform)",
+      "Blender or 3ds Max familiarity a plus",
+      "Gaussian Splatting experience not required but beneficial",
+      "Portfolio or demo reel required"
+    ],
+    "notes": "Co.Society product runs on WebGPU + Gaussian Splatting (3DGS). Full-time or B2B contract. Apply by emailing cosociety.co with CV, portfolio, and short note of interest. Strong fit: Unreal Engine 5 + environment art + remote EU + mid-level match."
+  },
+  {
+    "id": "goodbye-kansas-realtime-technical-artist-2026",
+    "title": "Realtime Technical Artist",
+    "company": "Goodbye Kansas",
+    "location": "Europe (Remote or Hybrid)",
+    "url": "https://career.goodbyekansas.com/jobs/6038165-realtime-technical-artist",
+    "first_seen": "2026-12-15",
+    "fit": "medium",
+    "status": "new",
+    "posting_date": "unknown",
+    "requirements": [
+      "Real-time technical art experience (high-end in-game cinematics)",
+      "AAA game / co-development project context",
+      "Senior or lead-level realtime experience (per search summary \u2014 verify)",
+      "Real-time rendering pipeline knowledge"
+    ],
+    "notes": "Goodbye Kansas is a Swedish VFX/games studio (Stockholm-based). Freelance role for high-end in-game cinematics. Search summary suggests senior/lead-level experience may be required \u2014 verify before applying. Title does NOT say Senior, so worth confirming. Fit is medium pending seniority check."
+  },
+  {
+    "id": "previz-technician-live-events-unreal-ue-forum-2026",
+    "title": "Previsualisation Technician \u2013 Lighting / Live Events",
+    "company": "Unknown (posted on Unreal Engine forums)",
+    "location": "Remote (Europe preferred)",
+    "url": "https://forums.unrealengine.com/t/paid-contract-previsualisation-technician-lighting-live-events-vectorworks-unreal-depence/2725696",
+    "first_seen": "2026-12-15",
+    "fit": "medium",
+    "status": "new",
+    "posting_date": "unknown",
+    "requirements": [
+      "Vectorworks (lighting/live events CAD)",
+      "Unreal Engine (real-time previs)",
+      "Depence (live event visualisation software)",
+      "Junior to mid-level (building freelance pool)",
+      "Remote, Europe preferred"
+    ],
+    "notes": "Freelance pool building for live events previs \u2014 rate listed as competitive depending on experience. Partial skill match: Unreal Engine yes, but Vectorworks and Depence are live events-specific tools Shem hasn't used. Worth reviewing if open to learning Depence. Company name not disclosed in forum post."
+  },
+  {
+    "id": "expo-centric-mid-3d-exhibition-designer-philippines-2026",
+    "title": "Mid-Level 3D Exhibition Designer",
+    "company": "Expo Centric",
+    "location": "Pasig City, Metro Manila, Philippines (In-Office)",
+    "url": "https://builtin.com/job/mid-level-3d-exhibition-designer/7949008",
+    "first_seen": "2026-12-15",
+    "fit": "low",
+    "status": "skipped",
+    "posting_date": "unknown",
+    "requirements": [
+      "3+ years exhibition, trade show or related design",
+      "Revit (exhibition stand modelling)",
+      "Twinmotion or Adobe Creative Suite (3D visualisation)",
+      "In-office, Pasig City Philippines"
+    ],
+    "skip_reason": "In-Office only in Philippines \u2014 requires full relocation from Dublin. Deal-breaker per candidate rules. Also Revit/Twinmotion are not in Shem's core toolkit."
   }
 ]
