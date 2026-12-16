@@ -10878,5 +10878,167 @@
       "In-office, Pasig City Philippines"
     ],
     "skip_reason": "In-Office only in Philippines \u2014 requires full relocation from Dublin. Deal-breaker per candidate rules. Also Revit/Twinmotion are not in Shem's core toolkit."
+  },
+  {
+    "id": "territory-studio-compositor-mid-ftc-2026",
+    "title": "Compositor \u2013 Mid-Level, 3-Month FTC",
+    "company": "Territory Studio",
+    "location": "UK / Remote",
+    "url": "https://territorystudio.teamtailor.com/jobs/7634642-compositor-mid-level-3-month-ftc",
+    "first_seen": "2026-12-16",
+    "fit": "high",
+    "status": "new",
+    "posting_date": "unknown",
+    "requirements": [
+      "Mid-level compositor (inferred from title)",
+      "3-month fixed-term contract",
+      "VFX/motion design studio (The Batman, Dune, Avengers credits)",
+      "Likely Nuke or After Effects compositing tools"
+    ],
+    "notes": "Territory Studio is a UK-based VFX/screen graphics studio with major film credits. Mid-level FTC. Verify remote eligibility from Ireland and posting date before applying."
+  },
+  {
+    "id": "ink-light-blender-lighting-artist-2026",
+    "title": "Blender Lighting Artist",
+    "company": "Ink Light",
+    "location": "Dublin, Ireland",
+    "url": "https://animationireland.com/job/ink-light-are-hiring-a-blender-lighting-artist",
+    "first_seen": "2026-12-16",
+    "fit": "high",
+    "status": "new",
+    "posting_date": "unknown",
+    "requirements": [
+      "Blender (lighting focus)",
+      "Dublin-based animation/VFX studio",
+      "Lighting and rendering pipeline experience"
+    ],
+    "notes": "Dublin studio, Blender-primary. No date in search snippet \u2014 verify at animationireland.com before applying."
+  },
+  {
+    "id": "pixaera-technical-artist-2026",
+    "title": "Technical Artist",
+    "company": "Pixaera",
+    "location": "Dublin (likely)",
+    "url": "https://apply.workable.com/pixaera/jobs/view/F4875E4EB2.md",
+    "first_seen": "2026-12-16",
+    "fit": "high",
+    "status": "new",
+    "posting_date": "unknown",
+    "requirements": [
+      "Technical Artist role at interactive/EdTech platform",
+      "Real-time 3D pipeline likely (Unreal/Blender)",
+      "Tool and workflow development"
+    ],
+    "notes": "Pixaera is a Dublin-based interactive simulation/EdTech platform. No date in search snippet \u2014 verify before applying."
+  },
+  {
+    "id": "brown-bag-films-environment-artist-zerply-2026",
+    "title": "Environment Artist",
+    "company": "Brown Bag Films",
+    "location": "Dublin, Ireland",
+    "url": "https://zerply.com/industry-jobs/Environment-Artist-Brown-bag-films-Dublin-29Fe4qS7",
+    "first_seen": "2026-12-16",
+    "fit": "high",
+    "status": "new",
+    "posting_date": "unknown",
+    "requirements": [
+      "Environment artist (likely Unreal Engine or Blender)",
+      "Dublin-based animation studio (Netflix/Disney credits)",
+      "World-building, procedural modeling"
+    ],
+    "notes": "Brown Bag Films is a cold-call target. Zerply listing may be older \u2014 verify via Brown Bag Films careers page directly. Distinct from the Technical Artist role (also Brown Bag, seen 2026-12-09)."
+  },
+  {
+    "id": "superside-freelance-creative-technologist-2026",
+    "title": "Freelance Creative Technologist",
+    "company": "Superside",
+    "location": "Remote / Dublin",
+    "url": "https://builtindublin.ie/job/creative-technologist-freelance/6702031",
+    "first_seen": "2026-12-16",
+    "fit": "medium",
+    "status": "new",
+    "posting_date": "unknown",
+    "requirements": [
+      "Freelance creative technologist role",
+      "Global creative-as-a-service platform",
+      "Creative + technical skills intersection"
+    ],
+    "notes": "Superside global creative platform. Freelance, remote-eligible. Verify specific tool requirements (likely digital advertising/brand focus). No date confirmed."
+  },
+  {
+    "id": "workable-motion-designer-unknown-co-2026",
+    "title": "Motion Designer",
+    "company": "Unknown (Workable listing)",
+    "location": "Unknown",
+    "url": "https://jobs.workable.com/jobs/4ae27d97-f148-41ae-abbd-1054f1e26c55.md",
+    "first_seen": "2026-12-16",
+    "fit": "medium",
+    "status": "new",
+    "posting_date": "unknown",
+    "requirements": [
+      "Motion design (tools and scope unconfirmed)",
+      "Company and location unknown from search snippet"
+    ],
+    "notes": "Company not visible in search snippet. Verify company, location, and tools (Blender/UE vs After Effects-only) before applying."
+  },
+  {
+    "id": "boulder-media-2d-compositor-dublin-2026",
+    "title": "2D Compositor",
+    "company": "Boulder Media",
+    "location": "Dublin, Ireland",
+    "url": "https://outscal.com/job/2d-compositor-at-boulder-media-in-dublin-republic-of-ireland",
+    "first_seen": "2026-12-16",
+    "fit": "medium",
+    "status": "new",
+    "posting_date": "unknown",
+    "requirements": [
+      "ToonBoom Harmony (2D animation compositing)",
+      "After Effects",
+      "Dublin-based animation studio",
+      "2D compositor focus (kids TV / animation)"
+    ],
+    "notes": "Partial skill match \u2014 Shem's compositing is 3D/VFX-focused (Disney+ Studio Meala). After Effects overlap helps but ToonBoom Harmony is not in his toolkit. Only worth pursuing if 3D elements are involved."
+  },
+  {
+    "id": "brown-bag-films-senior-unreal-generalist-skip-2026",
+    "title": "Senior Unreal Environment Generalist",
+    "company": "Brown Bag Films",
+    "location": "Dublin, Ireland",
+    "url": "https://www.jobijoba.ie/job/16/0e048e4f6cce50c5256242ae7fab0f62",
+    "first_seen": "2026-12-16",
+    "fit": "high",
+    "status": "skipped",
+    "posting_date": "possibly 2026-12-18",
+    "requirements": [
+      "Unreal Engine (environment generalist)",
+      "12-month contract",
+      "Dublin-based"
+    ],
+    "skip_reason": "Senior title in search snippet \u2014 deal-breaker. Needs manual verification: if the actual posting does not say Senior, reconsider. Possibly Dec 18 2026 (snippet date) \u2014 may be a future posting.",
+    "notes": "Search snippet said '18 December' \u2014 could be a posting date in the future (Dec 18 2026). Manual check recommended given Brown Bag Films is a priority target."
+  },
+  {
+    "id": "void-interactive-environment-artist-hitmarker-2026",
+    "title": "Environment Artist \u2013 Ready or Not",
+    "company": "VOID Interactive",
+    "location": "Europe (Remote)",
+    "url": "https://hitmarker.net/jobs/void-interactive-environment-artist-ready-or-not-europe-2483374",
+    "first_seen": "2026-12-16",
+    "fit": "high",
+    "status": "skipped",
+    "posting_date": "unknown",
+    "skip_reason": "Duplicate role \u2014 VOID Interactive Environment Artist already in seen_jobs (first seen 2026-07-14). New URL (hitmarker.net) for same company/role."
+  },
+  {
+    "id": "unknown-experience-designer-xr-dublin-2026",
+    "title": "Experience Designer (Spatial / AR / XR)",
+    "company": "Unknown",
+    "location": "Dublin",
+    "url": "https://www.jobijoba.ie/job/16/fc97479ae4b02d31ed98471f5c8a8b2a",
+    "first_seen": "2026-12-16",
+    "fit": "medium",
+    "status": "skipped",
+    "posting_date": "unknown",
+    "skip_reason": "Unknown company, jobijoba URL is likely an aggregator redirect. Possibly senior level (5+ years required from snippet context). Could not verify via WebFetch (jobijoba.ie blocked by network policy)."
   }
 ]
