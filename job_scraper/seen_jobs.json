@@ -11118,5 +11118,57 @@
     "posting_date": "unknown",
     "requirements": [],
     "skip_reason": "Posting date unverified (listed \"15 January\", no year); likely stale"
+  },
+  {
+    "id": "jobgether-(partner)-motion-&-video-designer-2026-12-24",
+    "title": "Motion & Video Designer",
+    "company": "Jobgether (partner)",
+    "location": "Ireland (remote)",
+    "url": "https://jobs.lever.co/jobgether/1ac19cc6-7654-4936-9fa2-eb61fe0f9944",
+    "first_seen": "2026-12-24",
+    "fit": "medium",
+    "status": "skipped",
+    "posting_date": "unknown",
+    "requirements": [],
+    "skip_reason": "Posting date unverifiable (host not fetchable); no Blender/Unreal mentioned"
+  },
+  {
+    "id": "superside-senior-creative-technologist-2026-12-24",
+    "title": "Senior Creative Technologist",
+    "company": "Superside",
+    "location": "Remote",
+    "url": "https://builtindublin.ie/job/senior-creative-technologist/4637618",
+    "first_seen": "2026-12-24",
+    "fit": "medium",
+    "status": "skipped",
+    "posting_date": "unknown",
+    "requirements": [],
+    "skip_reason": "Senior title"
+  },
+  {
+    "id": "panic-stations-senior-3d-artist-(generalist)-2026-12-24",
+    "title": "Senior 3D Artist (Generalist)",
+    "company": "Panic Stations",
+    "location": "Remote UK/EU",
+    "url": "https://blenderartists.org/t/3d-generalist-role-at-earth2050/1626933",
+    "first_seen": "2026-12-24",
+    "fit": "medium",
+    "status": "skipped",
+    "posting_date": "unknown",
+    "requirements": [],
+    "skip_reason": "Senior title"
+  },
+  {
+    "id": "verve-mid-weight-/-senior-designer-2026-12-24",
+    "title": "Mid-weight / Senior Designer",
+    "company": "Verve",
+    "location": "Dublin",
+    "url": "https://www.ziprecruiter.ie/jobs/582970288-mid-weight-senior-designer-at-verve",
+    "first_seen": "2026-12-24",
+    "fit": "low",
+    "status": "skipped",
+    "posting_date": "unknown",
+    "requirements": [],
+    "skip_reason": "Posted Aug 2026, outside 14-day window"
   }
 ]
