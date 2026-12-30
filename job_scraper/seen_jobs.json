@@ -11237,5 +11237,44 @@
       "Blender, Maya, Substance 3D or similar"
     ],
     "skip_reason": "Undated, location eligibility unverified; host not reachable for verification"
+  },
+  {
+    "id": "accenture-junior-creative-technologist-2026-12-30",
+    "title": "Junior Creative Technologist (Centre for Innovation)",
+    "company": "Accenture",
+    "location": "Dublin 2",
+    "url": "https://en.wizbii.com/company/accenture/job/junior-creative-technologist-centre-for-innovation",
+    "first_seen": "2026-12-30",
+    "fit": "medium",
+    "status": "skipped",
+    "posting_date": "unknown",
+    "requirements": [],
+    "skip_reason": "Junior-level, undated ('expires soon'); host not reachable to verify"
+  },
+  {
+    "id": "zaum-3d-generalist-contractor-2026-12-30",
+    "title": "3D Generalist (Contractor)",
+    "company": "Zaum Studio",
+    "location": "unknown",
+    "url": "https://zaumstudio.com/jobs/3d-generalist-(contractor)",
+    "first_seen": "2026-12-30",
+    "fit": "medium",
+    "status": "skipped",
+    "posting_date": "unknown",
+    "requirements": [],
+    "skip_reason": "Undated, location eligibility unverified; host not reachable"
+  },
+  {
+    "id": "kreuzer-3d-artist-generalist-2026-12-30",
+    "title": "3D Artist / Generalist (Blender)",
+    "company": "Kreuzer Design",
+    "location": "St. Gallen, Switzerland (hybrid/remote)",
+    "url": "unknown (surfaced via web search)",
+    "first_seen": "2026-12-30",
+    "fit": "medium",
+    "status": "skipped",
+    "posting_date": "unknown",
+    "requirements": [],
+    "skip_reason": "Switzerland-based, EU remote eligibility unverified, undated"
   }
 ]
